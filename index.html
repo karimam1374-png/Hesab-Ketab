@@ -2,7 +2,7 @@
 <html lang="fa" dir="rtl"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#1f3a93">
+<meta name="theme-color" content="#1f3a93"><meta name="color-scheme" content="only light">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <title>حساب و کتاب</title>
 <link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
@@ -29,8 +29,7 @@
 .bkf span{font-size:24px;line-height:1;color:#fbd23a}
 </style>
 <style>
-:root{--bg:#eaf3ff;--bgi:linear-gradient(180deg,#d9eaff 0,#eef5ff 38%,#fff6df 100%);--y:#fbd23a;--c:#fff;--t:#14224f;--m:#5a6a93;--a:#1f3a93;--a2:#3b6fe0;--l:#cfdff8;--soft:#e4edff;--ok:#15803d;--okb:#dcfce7;--wn:#b45309;--wnb:#fef3c7;--bd:#b91c1c;--bdb:#fee2e2}
-@media(prefers-color-scheme:dark){:root{--bg:#0b1630;--bgi:none;--c:#13213f;--t:#e6eeff;--m:#9db0d4;--a:#60a5fa;--a2:#3b82f6;--l:#26396a;--soft:#1a2c55;--ok:#4ade80;--okb:#14532d;--wn:#fbbf24;--wnb:#422006;--bd:#f87171;--bdb:#450a0a}}
+:root{color-scheme:only light;--bg:#eaf3ff;--bgi:linear-gradient(180deg,#d9eaff 0,#eef5ff 38%,#fff6df 100%);--y:#fbd23a;--c:#fff;--t:#14224f;--m:#5a6a93;--a:#1f3a93;--a2:#3b6fe0;--l:#cfdff8;--soft:#e4edff;--ok:#15803d;--okb:#dcfce7;--wn:#b45309;--wnb:#fef3c7;--bd:#b91c1c;--bdb:#fee2e2}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0}body{background-color:var(--bg);background-image:var(--bgi);background-attachment:fixed;color:var(--t);font-family:Yekan,Vazirmatn,Tahoma,system-ui,sans-serif;line-height:1.8;font-size:16px;padding-bottom:env(safe-area-inset-bottom)}
 #app{max-width:1100px;margin:0 auto;padding:0 14px 100px}
@@ -49,7 +48,7 @@ button{font:inherit;cursor:pointer}
 .cd.big{display:flex;gap:14px;align-items:center;width:100%;text-align:right;background:linear-gradient(135deg,#14235c,#1f3a93 55%,#3b6fe0);color:#fff;border:0;border-bottom:5px solid var(--y);border-radius:16px;padding:16px}
 .cd.big .i{font-size:38px;line-height:1.2}.cd.big b{display:block;font-size:19px}.cd.big small{display:block;color:#e0ecff;font-size:13px}
 .bt{display:block;width:100%;border:0;border-radius:12px;padding:12px 14px;background:var(--a);color:#fff;font-weight:700;font-size:16px;margin:6px 0}
-@media(prefers-color-scheme:dark){.bt{color:#0b1630}}
+
 .bt.g{background:transparent;color:var(--a);border:2px solid var(--a)}.bt.r{background:var(--bdb);color:var(--bd)}
 input,select,textarea{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1.5px solid var(--l);border-radius:12px;background:var(--bg);color:var(--t);margin:4px 0}
 input:focus,textarea:focus{outline:none;border-color:var(--a)}textarea{min-height:90px;line-height:1.9}
@@ -58,7 +57,7 @@ label.f{display:block;font-size:13px;color:var(--m);margin-top:8px}
 .seg button{border:2px solid var(--l);background:var(--c);color:var(--t);border-radius:12px;padding:12px;font-size:17px;font-weight:800}
 .seg button.on.p{background:var(--bdb);border-color:var(--bd);color:var(--bd)}.seg button.on.r{background:var(--okb);border-color:var(--ok);color:var(--ok)}
 .chip{display:inline-block;border:1px solid var(--l);background:var(--soft);color:var(--t);border-radius:999px;padding:6px 14px;font-size:14px}
-.chip.on{background:var(--a);color:#fff;border-color:var(--a)}@media(prefers-color-scheme:dark){.chip.on{color:#0b1630}}
+.chip.on{background:var(--a);color:#fff;border-color:var(--a)}
 .mx{overflow-x:auto;background:var(--c);border:1px solid var(--l);border-radius:14px;margin-bottom:12px}
 .tb{border-collapse:separate;border-spacing:0;width:100%;min-width:640px}
 .tb th,.tb td{padding:8px 8px;text-align:center;border-bottom:1px solid var(--l);vertical-align:middle;font-size:14.5px}
@@ -73,7 +72,7 @@ label.f{display:block;font-size:13px;color:var(--m);margin-top:8px}
 .nt{display:flex;gap:8px;align-items:flex-start;background:var(--wnb);color:var(--wn);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:14px;cursor:pointer}
 .nt span{flex:1}
 .fab{position:fixed;left:16px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:15;border:0;border-radius:999px;background:var(--a);color:#fff;font-weight:800;padding:14px 20px;font-size:16px;box-shadow:0 6px 18px #1d4ed855}
-@media(prefers-color-scheme:dark){.fab{color:#0b1630}}
+
 .emp{text-align:center;color:var(--m);padding:22px 8px}
 #toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#0f1f3d;color:#fff;padding:9px 16px;border-radius:12px;z-index:120;font-size:14px;display:none}
 .sec{font-size:13px;color:var(--m);margin:16px 4px 8px;font-weight:700}
@@ -93,7 +92,7 @@ label.f{display:block;font-size:13px;color:var(--m);margin-top:8px}
 .dpg.mg{grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:6px}.dpg.mg .dd{height:50px;font-size:17px;font-weight:700}.dd.cur{box-shadow:inset 0 0 0 2px var(--a)}.mpb{display:flex;gap:8px;margin-top:8px}.mpb .bt{flex:1;margin:0}td.mc{cursor:pointer;color:var(--a);font-weight:700}td.mc.e{color:var(--m);font-weight:400}
 .dd{border:0;background:var(--soft);color:var(--t);border-radius:10px;height:40px;font-size:16px;padding:0}.dd.on{background:var(--a);color:#fff}
 .lk{color:#1d4ed8;font-weight:800;text-decoration:underline;text-underline-offset:5px;display:inline-block;padding:2px 0;cursor:pointer}
-@media(prefers-color-scheme:dark){.lk{color:#7db4ff}}
+
 .tb tr.pl td{background:color-mix(in srgb,#2563eb 9%,var(--c))}.tb .s2 small.bl{color:#1d4ed8}
 .pgb{height:10px;background:var(--l);border-radius:8px;overflow:hidden;margin:0 0 12px}.pgb i{display:block;height:100%;background:var(--ok);border-radius:8px}
 .plh{display:flex;align-items:center;gap:10px;margin:0 0 8px}
@@ -161,12 +160,12 @@ if(!S.impGold2){const r=S.rows.find(x=>x.id=='r10')||S.rows.find(x=>x.v.some(v=>
 if(!S.impCash){Object.keys(S.pl).forEach(id=>{const L=S.pl[id];if(!L||L.unit!='سوت')return;L.cash=1;(L.items||[]).forEach(it=>{if(it.tm==null){const m=nd(it.note).match(/^([\d.]+)میلیون/);if(m)it.tm=Math.round(parseFloat(m[1])*1000)}})});S.impCash=1}
 /* تبدیل یک‌باره‌ی ستون «مبلغ پرداختی» از هزار تومان به میلیون تومان */
 if(!S.impCashM){Object.keys(S.pl).forEach(id=>{const L=S.pl[id];if(!L||!L.cash)return;(L.items||[]).forEach(it=>{if(it.tm!=null&&it.tm!==''&&!isNaN(+it.tm))it.tm=Math.round(+it.tm)/1000})});S.impCashM=1}
-if(!S.car||!Array.isArray(S.car.items))S.car={"items": [{"id": "c1", "t": "روغن", "km": 217, "iv": 4}, {"id": "c2", "t": "فیلتر روغن", "km": 217, "iv": 4}, {"id": "c3", "t": "فیلتر هوا", "km": 217, "iv": 4}, {"id": "c4", "t": "صافی بنزین", "km": 217, "iv": 10}, {"id": "c5", "t": "تسمه تایم", "km": 212, "iv": 60}, {"id": "c6", "t": "تسمه دینام", "km": 212, "iv": 60}, {"id": "c7", "t": "واتر پمپ", "km": null, "iv": 60}, {"id": "c8", "t": "شمع و وایر", "km": 212, "iv": 25, "note": "۲۱۲ تا شست و شو"}, {"id": "c9", "t": "شست و شو انژکتور", "km": 212, "iv": 25}, {"id": "c10", "t": "سرویس دینام", "km": null, "iv": 30}, {"id": "c11", "t": "دیسک و صفحه", "km": null, "iv": 70}, {"id": "c12", "t": "گاز و روغن کولر", "km": null, "iv": 70}, {"id": "c13", "t": "روغن گیربکس", "km": null, "iv": 40}, {"id": "c14", "t": "لنت ترمز", "km": null, "iv": 40}, {"id": "c15", "t": "آب رادیات", "km": 212, "iv": 40}, {"id": "c16", "t": "روغن ترمز", "km": null, "iv": 60}, {"id": "c17", "t": "جابجایی لاستیک", "km": null, "iv": 15}], "notes": [{"d": "", "t": "ریمپ شد ، در دمای ۸۴ فن اول روشن میشه و در دمای ۸۹ فن دوم روشن میشه. قبلا این اعداد بترتیب ۹۰ و ۹۶ بود"}, {"d": "۲۵ تیر ۱۴۰۵", "t": "تعویض منبع اگزوز در تاریخ ۲۵ تیر ماه ۱۴۰۵"}, {"d": "۸ مرداد", "t": "تعویض باتری ماشین ، صبا باتری واریان، ۵ تومن"}, {"d": "۶ مهر ۱۴۰۵", "t": "ماشین روغن ریزی شدید داشت پیش داوود سرسیلندر باز کردم ترسیدن کم تراش شد و آخرین سرسیلندر دفعه بعد باید سرسیلندر نو بخرم ۱۳ میلیون هزینه"}]};if(!Array.isArray(S.car.notes))S.car.notes=[];
+if(!S.car||!Array.isArray(S.car.items))S.car={"items": [{"id": "c1", "t": "روغن", "km": 217, "iv": 4}, {"id": "c2", "t": "فیلتر روغن", "km": 217, "iv": 4}, {"id": "c3", "t": "فیلتر هوا", "km": 217, "iv": 4}, {"id": "c4", "t": "صافی بنزین", "km": 217, "iv": 10}, {"id": "c5", "t": "تسمه تایم", "km": 212, "iv": 60}, {"id": "c6", "t": "تسمه دینام", "km": 212, "iv": 60}, {"id": "c7", "t": "واتر پمپ", "km": null, "iv": 60}, {"id": "c8", "t": "شمع و وایر", "km": 212, "iv": 25, "note": "۲۱۲ تا شست و شو"}, {"id": "c9", "t": "شست و شو انژکتور", "km": 212, "iv": 25}, {"id": "c10", "t": "سرویس دینام", "km": null, "iv": 30}, {"id": "c11", "t": "دیسک و صفحه", "km": null, "iv": 70}, {"id": "c12", "t": "گاز و روغن کولر", "km": null, "iv": 70}, {"id": "c13", "t": "روغن گیربکس", "km": null, "iv": 40}, {"id": "c14", "t": "لنت ترمز", "km": null, "iv": 40}, {"id": "c15", "t": "آب رادیات", "km": 212, "iv": 40}, {"id": "c16", "t": "روغن ترمز", "km": null, "iv": 60}, {"id": "c17", "t": "جابجایی لاستیک", "km": null, "iv": 15}], "notes": [{"d": "", "t": "ریمپ شد ، در دمای ۸۴ فن اول روشن میشه و در دمای ۸۹ فن دوم روشن میشه. قبلا این اعداد بترتیب ۹۰ و ۹۶ بود"}, {"d": "۲۵ تیر ۱۴۰۵", "t": "تعویض منبع اگزوز در تاریخ ۲۵ تیر ماه ۱۴۰۵"}, {"d": "۸ مرداد", "t": "تعویض باتری ماشین ، صبا باتری واریان، ۵ تومن"}, {"d": "۶ مهر ۱۴۰۵", "t": "ماشین روغن ریزی شدید داشت پیش داوود سرسیلندر باز کردم ترسیدن کم تراش شد و آخرین سرسیلندر دفعه بعد باید سرسیلندر نو بخرم ۱۳ میلیون هزینه"}]};if(!Array.isArray(S.car.notes))S.car.notes=[];if(!Array.isArray(S.car.hist))S.car.hist=[];
 let svT=0;const flush=()=>{clearTimeout(svT);try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('⚠ ذخیره‌سازی ناموفق بود.')}},save=()=>{clearTimeout(svT);svT=setTimeout(flush,150)};
 addEventListener('pagehide',flush);document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='hidden')flush()});
 function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',2200)}
 const LOGO='<img class="logo" src="icon-192.png" alt="">',FIELDS=['n','type','t','amt','desc','last','end','calc','plist'];
-let V='home',P=null,D=null,MK=nowMonth(),AQT='list';const ST=[];
+let V='home',P=null,D=null,MK=nowMonth(),AQT='list',CT='list',CL=0;const ST=[];
 function go(v,p){ST.push([V,P]);V=v;P=p||null;history.pushState({},'');window.scrollTo(0,0);render()}
 function back(){if(ST.length)history.back();else{V='home';P=null;D=null;render()}}
 addEventListener('popstate',()=>{if(ST.length){const x=ST.pop();V=x[0];P=x[1];D=null;render()}else{V='home';render()}});
@@ -250,10 +249,13 @@ function vPe(){const d=D;return top(d._new?'پرداخت جدید':'ویرایش
 function vNote(){return top(D._new?'یادداشت جدید':'ویرایش یادداشت')+`<div class="k"><textarea data-f="text" placeholder="متن یادداشت">${E(D.text)}</textarea></div><button class="bt" data-a="noteSave">💾 ذخیره</button>${D._new?'':'<button class="bt r" data-a="noteDel">🗑 حذف</button>'}`}
 
 const cnum=v=>v==null||v===''?'':fd(String(v)),cnext=x=>x.km==null||x.km===''?'—':mny((+x.km||0)+(+x.iv||0));
-function vCar(){let h=top('سرویس خودرو');
- h+=`<div class="hint">کیلومترها به «هزار کیلومتر» است (مثلاً ۲۱۷ یعنی ۲۱۷٬۰۰۰). کیلومتر و فاصله‌ی هر ردیف را مستقیم در جدول تغییر دهید؛ «کیلومتر بعدی» خودکار حساب می‌شود.</div>`;
- h+=`<div class="mx"><table class="tb" style="min-width:600px"><thead><tr><th class="s1">ردیف</th><th class="s2">نام</th><th>کیلومتر</th><th>فاصله تا بعدی</th><th>کیلومتر بعدی</th><th>انجام شد / برگشت / ویرایش</th></tr></thead><tbody>`;
- h+=S.car.items.map((x,i)=>`<tr style="cursor:default"><td class="s1">${fd(i+1)}</td><td class="s2">${E(x.t)}${x.note?`<small>${E(x.note)}</small>`:''}</td><td><input class="ci" data-c="km:${x.id}" inputmode="decimal" value="${cnum(x.km)}" placeholder="—"></td><td><input class="ci" data-c="iv:${x.id}" inputmode="decimal" value="${cnum(x.iv)}"></td><td class="pay" id="cn-${x.id}">${cnext(x)}</td><td style="white-space:nowrap;min-width:130px"><button class="pc ${x.dn?'on':''}" data-a="cdone:${x.id}" aria-label="ثبت سرویس انجام‌شده">${x.dn?'✓':''}</button> <button class="ib" data-a="cundo:${x.id}" aria-label="برگشت">↩</button> <button class="ib" data-a="cedit:${x.id}" aria-label="ویرایش">✏️</button></td></tr>`).join('');
+const cTabs=()=>`<div class="seg" style="margin:0 0 10px"><button class="${CT!='hist'?'on r':''}" data-a="ct:list">🚗 سرویس‌ها</button><button class="${CT=='hist'?'on r':''}" data-a="ct:hist">🧾 سوابق سرویس</button></div>`;
+function vCarHist(){const H=S.car.hist.slice().sort((a,b)=>b.ts-a.ts);if(!H.length)return'<div class="emp">هنوز سرویسی ثبت نشده است.<br><small>از این به بعد، با تیک‌زدن هر ردیف، کیلومتر و سرویس انجام‌شده همین‌جا با روز، تاریخ و ساعت ثبت می‌شود.</small></div>';
+ return`<div class="g3" style="grid-template-columns:1fr"><div class="st"><small>تعداد سرویس‌های ثبت‌شده</small><b>${fd(H.length)}</b></div></div>`+H.map(x=>{const f=hFmt(x.ts);return`<div class="hl"><div class="hb"><b>${E(x.t)}</b><span class="ha">${mny(x.km)} هزار کیلومتر</span></div><div class="hm">${f.day}، ${f.date} — ساعت ${f.time}</div><div class="hm">کیلومتر بعدی ثبت‌شده: ${mny(x.nk)}</div><button class="dl" data-a="chd:${x.ts}" aria-label="حذف از سوابق">🗑</button></div>`}).join('')}
+function vCar(){let h=top('سرویس خودرو')+cTabs();if(CT=='hist')return h+vCarHist();
+ h+=`<div class="hint">کیلومترها به «هزار کیلومتر» است (مثلاً ۲۱۷ یعنی ۲۱۷٬۰۰۰). با زدن تیک اول هر ردیف، سرویس با کیلومتر فعلی در «سوابق سرویس» ثبت می‌شود، «کیلومتر بعدی» جای کیلومتر می‌نشیند و تیک دوباره خالی می‌شود. برای ثبت اشتباهی از دکمه‌ی ↩ استفاده کنید.</div>`;
+ h+=`<div class="mx"><table class="tb" style="min-width:600px"><thead><tr><th class="s0">ثبت</th><th class="s1">ردیف</th><th class="s2">نام</th><th>کیلومتر</th><th>فاصله تا بعدی</th><th>کیلومتر بعدی</th><th>برگشت / ویرایش</th></tr></thead><tbody>`;
+ h+=S.car.items.map((x,i)=>`<tr style="cursor:default"><td class="s0"><button class="pc rec" data-a="cdone:${x.id}" aria-label="ثبت سرویس انجام‌شده"></button></td><td class="s1">${fd(i+1)}</td><td class="s2">${E(x.t)}${x.note?`<small>${E(x.note)}</small>`:''}</td><td><input class="ci" data-c="km:${x.id}" inputmode="decimal" value="${cnum(x.km)}" placeholder="—"></td><td><input class="ci" data-c="iv:${x.id}" inputmode="decimal" value="${cnum(x.iv)}"></td><td class="pay" id="cn-${x.id}">${cnext(x)}</td><td style="white-space:nowrap;min-width:84px"><button class="ib" data-a="cundo:${x.id}" aria-label="برگشت آخرین ثبت">↩</button> <button class="ib" data-a="cedit:${x.id}" aria-label="ویرایش">✏️</button></td></tr>`).join('');
  h+=`</tbody></table></div><div class="sec">سایر توضیحات</div>`;
  h+=S.car.notes.length?S.car.notes.map((n,i)=>`<div class="nt" data-a="cnEdit:${i}"><span>${n.d?`<b>${E(n.d)}</b> — `:''}${E(n.t)}</span><span style="flex:0 0 auto">✏️</span></div>`).join(''):'<div class="m" style="padding:0 6px">توضیحی ندارید.</div>';
  return h+`<button class="bt g" data-a="cnNew">➕ توضیح جدید</button><button class="bt g" data-a="ciNew">➕ مورد جدید در جدول</button>`}
@@ -280,7 +282,7 @@ function liveSum(){const c=calc(MK),s=(i,v)=>{const e=$('#'+i);if(e)e.textConten
 document.addEventListener('input',e=>{const t=e.target;if(t.id=='plTot'){plOf(P.id).total=gU(plOf(P.id))?num(t.value):numM(t.value);save();const L=plOf(P.id),pd=plPaid(P.id),r=$('#plR');if(r){r.textContent=mny(L.total-pd);r.parentNode.className='st '+(L.total-pd<0?'bad':'good')}const b=$('#plB');if(b)b.style.width=(L.total?Math.min(100,Math.round(pd/L.total*100)):0)+'%';return}if(t.id=='sal'){setSal(MK,numM(t.value));save();liveSum();return}if(t.dataset&&t.dataset.c){const[f,id]=t.dataset.c.split(':'),x=S.car.items.find(q=>q.id==id);if(!x)return;const raw=nd(t.value).trim();if(f=='km')x.km=raw===''?null:num(raw);else x.iv=num(raw);if(x.dn){delete x.dn;delete x.prev;const b=document.querySelector('[data-a="cdone:'+id+'"]');if(b){b.classList.remove('on');b.textContent=''}}save();const c=$('#cn-'+id);if(c)c.textContent=cnext(x);return}if(t.dataset&&t.dataset.f&&D)D[t.dataset.f]=t.value});
 document.addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(!el)return;const a=el.dataset.a.split(':'),k=a[0];
  if(k=='bkd')return bkDownload();if(k=='bks')return bkShare();if(k=='bkc')return bkCopy();if(k=='bkr'){const x=$('#bkTx');return bkRestore(x?x.value.trim():'')}
- if(k=='go'){if(a[1]=='aq')AQT='list';return go(a[1])}if(k=='aqt'){AQT=a[1]=='hist'?'hist':'list';window.scrollTo(0,0);return render()}if(k=='hd'){if(!confirm('این مورد از سوابق حذف شود؟\n(تیک قسط و لیست پرداخت تغییری نمی‌کند)'))return;S.hist=(S.hist||[]).filter(h=>String(h.ts)!=a[1]);save();const y=scrollY;render();scrollTo(0,y);return}if(k=='back')return back();
+ if(k=='go'){if(a[1]=='aq')AQT='list';if(a[1]=='car')CT='list';return go(a[1])}if(k=='aqt'){AQT=a[1]=='hist'?'hist':'list';window.scrollTo(0,0);return render()}if(k=='hd'){if(!confirm('این مورد از سوابق حذف شود؟\n(تیک قسط و لیست پرداخت تغییری نمی‌کند)'))return;S.hist=(S.hist||[]).filter(h=>String(h.ts)!=a[1]);save();const y=scrollY;render();scrollTo(0,y);return}if(k=='back')return back();
  if(k=='mon'){let n=a[1]=='0'?nowMonth():mAdd(MK,+a[1]);if(n<MINM)n=MINM;MK=n;return render()}
  if(k=='pd'){const id=a[1],w=rowsFor(MK).find(r=>r.id==id),L0=S.pl[id],was=!!(S.paid[MK]&&S.paid[MK][id]);if(w&&w.plist&&!was&&L0&&L0.unit&&L0.unit!='هزار تومان')return goldAsk(w,id);return tick(id,0,0,el)}
  if(k=='gmx'){if(el.classList.contains('dpw')&&e.target!==el)return;GM=null;const g=$('#gm');if(g)g.innerHTML='';return}
@@ -322,12 +324,14 @@ document.addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(!
  if(k=='dpx'){if(el.classList.contains('dpw')&&e.target!==el)return;$('#dp').innerHTML='';return}
  if(k=='dpd'){const dt=DPs.y+'/'+p2(DPs.m)+'/'+p2(+a[1]);if(DPs.t=='pi'){const x=(plOf(P.id).items||[])[DPs.i];if(x){x.date=dt;delete x.dtxt;save()}$('#dp').innerHTML='';const y=scrollY;render();scrollTo(0,y);return}if(DPs.t=='pd')D.date=dt;else{D.end=dt;D.last=''}$('#dp').innerHTML='';return render()}
  if(k=='dpc'){D.end='';D.last='';return render()}
- if(k=='cundo'){const x=S.car.items.find(q=>q.id==a[1]);if(!x)return;if(x.prev===undefined)return toast('چیزی برای برگشت نیست.');x.km=x.prev;delete x.prev;delete x.dn;save();const y=scrollY;render();scrollTo(0,y);return toast('↩ '+x.t+': به کیلومتر قبلی برگشت')}
+ if(k=='cundo'){const x=S.car.items.find(q=>q.id==a[1]);if(!x)return;const hs=S.car.hist.filter(q=>q.id==x.id).sort((p,q)=>q.ts-p.ts),r=hs[0];if(!r)return toast('چیزی برای برگشت نیست.');S.car.hist=S.car.hist.filter(q=>q!==r);if(x.km==r.nk){x.km=r.km;toast('↩ '+x.t+': به کیلومتر قبلی برگشت و از سوابق حذف شد')}else toast('↩ از سوابق حذف شد (کیلومتر را دستی تغییر داده بودید؛ دست‌نخورده ماند)');delete x.dn;delete x.prev;save();const y=scrollY;render();scrollTo(0,y);return}
  if(k=='cedit'){const x=S.car.items.find(q=>q.id==a[1]);if(!x)return;D={id:x.id,t:x.t,km:x.km==null?'':String(x.km),iv:String(x.iv||''),note:x.note||''};return go('cedit')}
  if(k=='ciNew'){D={_new:1,id:uid(),t:'',km:'',iv:'',note:''};return go('cedit')}
  if(k=='ciSave'){if(!String(D.t).trim())return toast('نام را بنویسید.');const v={t:String(D.t).trim(),km:String(D.km).trim()===''?null:num(D.km),iv:num(D.iv),note:String(D.note||'').trim()};if(!v.iv)return toast('فاصله‌ی سرویس را وارد کنید.');if(D._new)S.car.items.push(Object.assign({id:D.id},v));else{const x=S.car.items.find(q=>q.id==D.id);if(x){if(x.km!==v.km){delete x.dn;delete x.prev}Object.assign(x,v);if(!v.note)delete x.note}}save();toast('✓ ذخیره شد');return back()}
  if(k=='ciDel'){if(!confirm('این مورد از جدول حذف شود؟'))return;S.car.items=S.car.items.filter(q=>q.id!=D.id);save();return back()}
- if(k=='cdone'){const x=S.car.items.find(q=>q.id==a[1]);if(!x)return;if(x.dn){x.km=x.prev;delete x.dn;delete x.prev;toast('↩ '+x.t+': به کیلومتر قبلی برگشت')}else{if(x.km==null||x.km===''||!(+x.iv))return toast('اول کیلومتر و فاصله را وارد کنید.');x.prev=x.km;x.km=Math.round(((+x.km)+(+x.iv))*100)/100;x.dn=1;toast('✓ '+x.t+': کیلومتر '+mny(x.km)+' • بعدی '+cnext(x))}save();const y=scrollY;render();scrollTo(0,y);return}
+ if(k=='cdone'){if(CL)return;const x=S.car.items.find(q=>q.id==a[1]);if(!x)return;if(x.km==null||x.km===''||!(+x.iv))return toast('اول کیلومتر و فاصله را وارد کنید.');const old=+x.km,nk=Math.round((old+(+x.iv))*100)/100;S.car.hist.push({id:x.id,t:x.t,km:old,nk,iv:+x.iv,ts:Date.now()});x.km=nk;delete x.dn;delete x.prev;save();CL=1;const bt=e.target.closest('[data-a]');if(bt){bt.classList.add('on');bt.textContent='✓'}const cn=$('#cn-'+x.id);toast('✓ '+x.t+' ثبت شد • کیلومتر جدید '+mny(nk)+' • بعدی '+cnext(x));setTimeout(()=>{CL=0;if(V=='car'){const y=scrollY;render();scrollTo(0,y)}},450);return}
+ if(k=='chd'){if(!confirm('این مورد از سوابق سرویس حذف شود؟\n(کیلومتر ردیف تغییری نمی‌کند؛ برای برگشت کیلومتر از ↩ در جدول استفاده کنید)'))return;S.car.hist=S.car.hist.filter(q=>String(q.ts)!=a[1]);save();const y=scrollY;render();scrollTo(0,y);return}
+ if(k=='ct'){CT=a[1]=='hist'?'hist':'list';window.scrollTo(0,0);return render()}
  if(k=='cnNew'){D={_new:1,d:'',text:''};return go('cnote')}
  if(k=='cnEdit'){const n=S.car.notes[+a[1]];if(!n)return;D={i:+a[1],d:n.d||'',text:n.t};return go('cnote')}
  if(k=='cnSave'){const t=String(D.text||'').trim();if(!t)return toast('متن را بنویسید.');const n={d:String(D.d||'').trim(),t};if(D._new)S.car.notes.push(n);else S.car.notes[D.i]=n;save();return back()}
